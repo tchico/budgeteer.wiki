@@ -3,6 +3,7 @@ Welcome to the budgeteer wiki!
 TODO LIST
 Categories
 * Replace the categories for a nestable ui element.
+* When creating a category, add it to existing budgets.
 
 Budget
 * Distinct table sections to the income and expense sections of the budget. Use row grouping or nesting.
