@@ -5,16 +5,23 @@ Categories
 * Replace the categories for a nestable ui element.
 
 Budget
-* Distinct table sections to the income and expense sections of the budget
+* Distinct table sections to the income and expense sections of the budget. Use row grouping or nesting.
+   http://datatables.net/examples/advanced_init/row_grouping.html
+* highlight the current month
+* Colour the categories that are in the red. Place an icon. Hover over the icon for explanation.
+* Toggle the real income/data for comparison of values
 
 Accounts:
-* 
+* Add accounts(init balance, bank, name)
 
 Transactions:
-*
+* Add manual transaction(account, date, description, amount, labels)
+* import csv from bank. Allow to define the format.
 
 Dashboard:
-*
+* Top categories
+* Alarms
+* Goals progress
 
 Goals:
-*
+* Saving goals
