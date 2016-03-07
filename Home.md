@@ -25,3 +25,10 @@ Dashboard:
 
 Goals:
 * Saving goals
+
+Forecast:
+* Plan for upcoming expenses.
+* Preview how your account balances are going to change with time.
+
+Reminders:
+* Calendar for the bills or reminders. Send email.
