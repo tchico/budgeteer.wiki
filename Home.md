@@ -21,9 +21,10 @@ Transactions:
 * import csv from bank. Allow to define the format.
 
 Dashboard:
-* Top categories
+* Top categories, cool charts
 * Alarms
 * Goals progress
+* Bills timeline
 
 Goals:
 * Saving goals.
@@ -36,3 +37,6 @@ Forecast:
 
 Reminders:
 * Calendar for the bills or reminders. Send email.
+
+Tour: 
+* for first time users
