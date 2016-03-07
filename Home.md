@@ -10,6 +10,7 @@ Budget
 * highlight the current month
 * Colour the categories that are in the red. Place an icon. Hover over the icon for explanation.
 * Toggle the real income/data for comparison of values
+* Slide bar view for all the categories in the current month
 
 Accounts:
 * Add accounts(init balance, bank, name)
@@ -24,10 +25,12 @@ Dashboard:
 * Goals progress
 
 Goals:
-* Saving goals
+* Saving goals.
+* Progress chart.
+* list of transactions per goal
 
 Forecast:
-* Plan for upcoming expenses.
+* Plan for upcoming expenses, using the calendar as support.
 * Preview how your account balances are going to change with time.
 
 Reminders:
