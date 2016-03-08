@@ -1,42 +1,47 @@
 Welcome to the budgeteer wiki!
 
-TODO LIST
-Categories
-* Replace the categories for a nestable ui element.
-* When creating a category, add it to existing budgets.
+# Functionalities
 
-Budget
+## Categories
+* Create categories (Income/Expense)
+* Create Sub-categories
+* When creating a category, add it to existing budgets.
+* When deleting a category, verify if it's being used in any budget. Should just make it marked as deleted for compatibility with past budgets.
+
+## Budget
+* Have a table with a column per month, and a row per category where I can set the budget for each month/category.
+* Have a top table with the summary of the income, expense, and balance. Updated automatically when I modify the budget.
 * Distinct table sections to the income and expense sections of the budget. Use row grouping or nesting.
    http://datatables.net/examples/advanced_init/row_grouping.html
-* highlight the current month
+* Highlight the current month with a strong border around the column or a different shade.
 * Colour the categories that are in the red. Place an icon. Hover over the icon for explanation.
 * Toggle the real income/data for comparison of values
 * Slide bar view for all the categories in the current month
 
-Accounts:
+## Accounts:
 * Add accounts(init balance, bank, name)
 
-Transactions:
+## Transactions:
 * Add manual transaction(account, date, description, amount, labels)
 * import csv from bank. Allow to define the format.
 
-Dashboard:
+## Dashboard:
 * Top categories, cool charts
 * Alarms
 * Goals progress
 * Bills timeline
 
-Goals:
+## Goals:
 * Saving goals.
 * Progress chart.
 * list of transactions per goal
 
-Forecast:
+## Forecast:
 * Plan for upcoming expenses, using the calendar as support.
 * Preview how your account balances are going to change with time.
 
-Reminders:
+## Reminders:
 * Calendar for the bills or reminders. Send email.
 
-Tour: 
+## Tour: 
 * for first time users
