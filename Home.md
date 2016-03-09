@@ -5,8 +5,9 @@ Welcome to the budgeteer wiki!
 ## Categories
 * Create categories (Income/Expense) DONE
 * Create Sub-categories DONE
-* When creating a category, add it to existing budgets.
-* When deleting a category, verify if it's being used in any budget. Should just make it marked as deleted for compatibility with past budgets.
+* When creating a category, add it to existing budgets. DONE
+* When deleting a category, verify if it's being used in any budget. (add/remove parent category if becomes a leaf) DONE
+* Should just make it marked as deleted for compatibility with past budgets.
 
 ## Budget
 * Have a table with a column per month, and a row per category where I can set the budget for each month/category. DONE
