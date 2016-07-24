@@ -1,5 +1,5 @@
 Welcome to the budgeteer wiki!
-
+![](https://github.com/tchico/budgeteer/blob/master/docs/Screen%20Shot%202016-07-24%20at%2019.48.43.png?raw=true)
 # Functionalities
 
 ## Categories
